@@ -1,6 +1,37 @@
+<h1 align="center">Hi 👋, I'm Nitin Bhati</h1>
+<h3 align="center">Aspiring Data Analyst from India</h3>
 
-# 💫 Hi 👋, I'm NITIN BHATI
-<br> <br><br> <br>Email Me 👉 ✉️  : bhatinitin751@gmail.com <br> <br>Currently working on Data Analysis and Excel dashboards. <br>Currently learning SQL, Python, Pandas and NumPy. <br>Looking to work on Data Analysis projects. <br>Enhancing my knowledge of advanced SQL and Power BI. <br>Feel free to ask me about – Excel, SQL, Python and Data Visualisation. <br>Contact me at – bhatinitin751@gmail.com <br>Objective – To become a Professional Data Analyst. <br>Fun Fact – I enjoy analysing data and generating useful information from it! 🙂 <br> <br>🛠️ Tech Stack: <br> <br>Python | SQL | Excel | Power BI | Pandas | NumPy <br> <br>Keep Learning – and keep progressing!
+<img align="right" alt="coding" width="400" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSCE2_vTk1CS43BbI4AQOfac2qHMU5xyhL40pP7u8cfeg&s=10">
+
+<p align="left"> <img src="https://komarev.com/ghpvc/?username=nitinbhati64&label=Profile%20views&color=0e75b6&style=flat" alt="nitinbhati64" /> </p>
+
+- 🔭 I’m currently working on **Sales Dashboard project**
+
+- 🌱 I’m currently learning **SQL,Python,Power BI,Statistics**
+
+- 👯 I’m looking to collaborate on **Data analysis and visualization**
+
+- 🤝 I’m looking for help with **Advanced SQL and Power BI**
+
+- 💬 Ask me about **Excel,SQL,data cleaning**
+
+- 📫 How to reach me **bhatinitin751@gmail.com**
+
+- ⚡ Fun fact **I Love Solving Problem And Learning New Technologies**
+
+<h3 align="left">Connect with me:</h3>
+<p align="left">
+
+</p>
+
+<h3 align="left">Languages and Tools:</h3>
+<p align="left"> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.microsoft.com/en-us/sql-server" target="_blank" rel="noreferrer"> <img src="https://www.svgrepo.com/show/303229/microsoft-sql-server-logo.svg" alt="mssql" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://scikit-learn.org/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="40" height="40"/> </a> <a href="https://seaborn.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" alt="seaborn" width="40" height="40"/> </a> <a href="https://www.sqlite.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="sqlite" width="40" height="40"/> </a> </p>
+
+<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=nitinbhati64&show_icons=true&locale=en&layout=compact" alt="nitinbhati64" /></p>
+
+<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=nitinbhati64&show_icons=true&locale=en" alt="nitinbhati64" /></p>
+
+<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=nitinbhati64&" alt="nitinbhati64" /></p>
 
 ## 🌐 Socials:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/nitinbhati._) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nitin-bhati-a7707b437) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:bhatinitin751@gmail.com) 
