@@ -1,9 +1,8 @@
 <p align="center">
   <img src="github image.jpg" alt="Nitin Bhati - Data Analyst Banner" width="100%" />
 </p>
-<h1 align=“center”>Hi 👋, I’m Nitin Bhati</h1>
 
-<h3 align=“center”>Aspiring Data Analyst | Python | SQL | Excel | Power BI</h3>
+
 <h1 align="center">Hi 👋, I'm Nitin Bhati</h1>
 <h3 align="center">Aspiring Data Analyst from India</h3>
 
