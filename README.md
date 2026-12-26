@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="banner.webp" alt="Nitin Bhati - Data Analyst Banner" width="100%" />
+  <img src="github image.jpg" alt="Nitin Bhati - Data Analyst Banner" width="100%" />
 </p>
 <h1 align=“center”>Hi 👋, I’m Nitin Bhati</h1>
 
